@@ -4109,10 +4109,10 @@
             <div class="col-md-3 mb-4">
                 <div class="sidebar-modern">
                     <div class="user-profile-modern">
-                        <img class="user-avatar-modern" src="https://img.icons8.com/color/48/test-account.png" alt="">
+                        <img class="user-avatar-modern" src="" alt="">
                         <div class="user-info-modern">
-                            <h6></h6>
-                            <p>+998950989950</p>
+                            <h6>{{ request.user.first_name }}</h6>
+                            <p>{{ request.user.phone_number }}</p>
                             <p></p>
                         </div>
                     </div>
@@ -4120,56 +4120,56 @@
 
                         <li class="nav-item">
                             <a href="{% url 'account' %}" class="nav-link">
-                                <img width="30" height="30" src="https://img.icons8.com/color/48/test-account.png" alt="test-account">
+                                <img width="30" height="30" src="" alt="test-account">
                                 <span>Mening kabinetim</span>
                             </a>
                         </li>
 
                         <li class="nav-item">
                             <a class="nav-link " href="{% url 'market' %}">
-                                <img width="30" height="30" src="https://img.icons8.com/color/48/small-business.png" alt="small-business"/>
+                                <img width="30" height="30" src="" alt="small-business"/>
                                 <span>Market</span>
                             </a>
                         </li>
                         <li class="nav-item">
                             <a href="{% url 'request' %}" class="nav-link ">
-                                <img width="30" height="30" src="https://img.icons8.com/color/48/ask-question.png" alt="ask-question"/>
+                                <img width="30" height="30" src="" alt="ask-question"/>
                                 <span>So'rovnomalar</span>
                             </a>
                         </li>
                         <li class="nav-item">
                             <a class="nav-link " href="{% url 'havolalar' %}">
-                                <img width="30" height="30" src="https://img.icons8.com/color/48/share--v2.png" alt="share--v2"/>
+                                <img width="30" height="30" src="" alt="share--v2"/>
                                 <span>Havolalar</span>
                             </a>
                         </li>
                         <li class="nav-item">
                             <a href="{% url 'stats' %}" class="nav-link ">
-                                <img width="30" height="30" src="https://img.icons8.com/color/48/statistics.png" alt="statistics"/>
+                                <img width="30" height="30" src="" alt="statistics"/>
                                 <span>Statistika</span>
                             </a>
                         </li>
                         <li class="nav-item">
                             <a class="nav-link " href="{% url 'konkurs' %}">
-                                <img width="30" height="30" src="https://img.icons8.com/color/48/trophy.png" alt="trophy"/>
+                                <img width="30" height="30" src="" alt="trophy"/>
                                 <span>Konkurs</span>
                             </a>
                         </li>
                         <li class="nav-item">
                             <a class="nav-link " href="{% url 'pay' %}">
-                                <img width="30" height="30" src="https://img.icons8.com/color/48/cash-in-hand.png" alt="cash-in-hand"/>
+                                <img width="30" height="30" src="" alt="cash-in-hand"/>
                                 <span>To'lov</span>
                             </a>
                         </li>
                         <li class="nav-item">
                             <a class="nav-link " href="{% url 'referal' %}">
-                                <img width="30" height="30" src="https://img.icons8.com/color/48/link--v1.png" alt="link--v1"/>
+                                <img width="30" height="30" src="" alt="link--v1"/>
                                 <span>Referal</span>
                             </a>
                         </li>
                         <li class="nav-item">
                             <a class="nav-link " href="{% url 'settings' %}">
-                                <img width="30" height="30" src="https://img.icons8.com/color/48/settings--v2.png" alt="settings--v2"/>
+                                <img width="30" height="30" src="" alt="settings--v2"/>
                                 <span>Sozlamalar</span>
                             </a>
                         </li>
